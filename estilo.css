@@ -1,6 +1,8 @@
   @font-face{font-family:"Saira Condensed";src:url(fonts/saira-condensed-900.woff2) format("woff2");font-weight:900;font-display:swap}
   @font-face{font-family:"Saira Condensed";src:url(fonts/saira-condensed-700.woff2) format("woff2");font-weight:700;font-display:swap}
+  @font-face{font-family:"Spirits Neutral";src:url(fonts/spirits-neutral-light.woff2) format("woff2");font-weight:300;font-display:swap}
   @font-face{font-family:"Spirits Neutral";src:url(fonts/spirits-neutral-400.woff2) format("woff2");font-weight:400;font-display:swap}
+  @font-face{font-family:"Spirits Neutral";src:url(fonts/spirits-neutral-black.woff2) format("woff2");font-weight:700 900;font-display:swap}
   @font-face{font-family:"Satoshi";src:url(fonts/satoshi-400.woff2) format("woff2");font-weight:400;font-display:swap}
   @font-face{font-family:"Satoshi";src:url(fonts/satoshi-500.woff2) format("woff2");font-weight:500;font-display:swap}
   @font-face{font-family:"Satoshi";src:url(fonts/satoshi-700.woff2) format("woff2");font-weight:700;font-display:swap}
