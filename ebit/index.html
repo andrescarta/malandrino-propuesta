@@ -23,7 +23,10 @@
   .supuestos li{margin-bottom:10px}
   table.pyl{font-size:13px} table.pyl td,table.pyl th{padding-left:10px;padding-right:10px} table.pyl tr.total td{font-size:19px}
   .aviso{border-left:3px solid var(--rojo);padding:4px 0 4px 16px;margin:24px 0;max-width:70ch}
+  html.embed nav,html.embed .hero .kicker,html.embed #supuestos .actions{display:none}
+  html.embed .hero{padding-top:32px}
 </style>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -103,14 +106,6 @@
         <tr><td>Marzo</td><td class="n">$22.273.907</td><td class="n">$4.326.718</td><td class="n">$1.336.434</td><td class="n">$16.610.754</td><td class="n">$4.574.548</td><td class="n">$1.628.452</td><td class="n">$1.421.044</td><td class="n">$673.265</td><td class="n"><b>$8.313.445</b></td><td class="n">37,3%</td></tr><tr><td>Abril</td><td class="n">$19.749.513</td><td class="n">$4.991.981</td><td class="n">$1.184.971</td><td class="n">$13.572.561</td><td class="n">$5.055.651</td><td class="n">$1.628.452</td><td class="n">$1.169.470</td><td class="n">$903.729</td><td class="n"><b>$4.815.259</b></td><td class="n">24,4%</td></tr><tr><td>Mayo</td><td class="n">$17.547.061</td><td class="n">$3.314.413</td><td class="n">$1.052.824</td><td class="n">$13.179.825</td><td class="n">$3.785.822</td><td class="n">$1.777.699</td><td class="n">$979.349</td><td class="n">$908.759</td><td class="n"><b>$5.728.196</b></td><td class="n">32,6%</td></tr><tr><td>Junio</td><td class="n">$12.281.166</td><td class="n">$3.647.076</td><td class="n">$736.870</td><td class="n">$7.897.220</td><td class="n">$3.415.243</td><td class="n">$1.777.699</td><td class="n">$898.969</td><td class="n">$702.456</td><td class="n"><b>$1.102.852</b></td><td class="n">9,0%</td></tr><tr><td>Julio</td><td class="n">$15.977.125</td><td class="n">$5.094.976</td><td class="n">$958.628</td><td class="n">$9.923.522</td><td class="n">$5.037.814</td><td class="n">$1.777.699</td><td class="n">$1.149.681</td><td class="n">$537.810</td><td class="n"><b>$1.420.518</b></td><td class="n">8,9%</td></tr><tr><td>Agosto</td><td class="n">$18.170.648</td><td class="n">$5.731.920</td><td class="n">$1.090.239</td><td class="n">$11.348.489</td><td class="n">$4.149.189</td><td class="n">$1.888.356</td><td class="n">$1.207.316</td><td class="n">$567.333</td><td class="n"><b>$3.536.295</b></td><td class="n">19,5%</td></tr><tr><td>Septiembre</td><td class="n">$15.550.493</td><td class="n">$4.153.336</td><td class="n">$933.030</td><td class="n">$10.464.127</td><td class="n">$4.265.024</td><td class="n">$1.888.356</td><td class="n">$1.396.539</td><td class="n">$511.774</td><td class="n"><b>$2.402.435</b></td><td class="n">15,4%</td></tr><tr><td>Octubre</td><td class="n">$17.567.300</td><td class="n">$6.578.089</td><td class="n">$1.054.038</td><td class="n">$9.935.173</td><td class="n">$4.896.083</td><td class="n">$1.888.356</td><td class="n">$1.389.294</td><td class="n">$608.648</td><td class="n"><b>$1.152.792</b></td><td class="n">6,6%</td></tr><tr class="total"><td>Total</td><td class="n">$139.117.213</td><td class="n">$37.838.509</td><td class="n">$8.347.034</td><td class="n">$92.931.671</td><td class="n">$35.179.374</td><td class="n">$14.255.069</td><td class="n">$9.611.662</td><td class="n">$5.413.774</td><td class="n"><b>$28.471.792</b></td><td class="n">20,5%</td></tr>
       </table>
     </div>
-    <p class="tbl-title" style="margin-top:48px;font-size:24px">Alquiler supuesto</p>
-    <p class="intro">Hoy el alquiler no se paga. Para el cálculo se supone un contrato de $2.000.000 por mes hoy, que se ajusta cada tres meses por IPC. Hacia atrás, cada tramo de tres meses se descuenta con la inflación de ese tramo.</p>
-    <div class="scroll">
-      <table>
-        <tr><th>Tramo</th><th class="n">Alquiler mensual</th><th>IPC INDEC del tramo</th><th class="n">Acumulado</th></tr>
-        <tr><td>Feb–Abr 2026</td><td class="n">$1.628.452</td><td>feb 2,9% · mar 3,4% · abr 2,6%</td><td class="n">9,2%</td></tr><tr><td>May–Jul 2026</td><td class="n">$1.777.699</td><td>may 2,1% · jun 1,9% · jul 2,1%</td><td class="n">6,2%</td></tr><tr><td>Ago–Oct 2026</td><td class="n">$1.888.356</td><td>ago 1,7% · sep 1,9% · oct 2,2%</td><td class="n">5,9%</td></tr><tr><td>Nov 2026–Ene 2027 (hoy)</td><td class="n">$2.000.000</td><td>—</td><td class="n">—</td></tr>
-      </table>
-    </div>
   </div>
 </section>
 
@@ -123,7 +118,7 @@
       <li><strong>Mercadería:</strong> pagos a proveedores registrados en Mercado Pago. Las compras pagadas en efectivo no están, y algunos meses incluyen pagos de deudas anteriores con proveedores.</li>
       <li><strong>Comisiones e Ingresos Brutos:</strong> 6% de las ventas (cerca de 3% de comisiones de cobro y 3% de IIBB), como en el resto de la propuesta.</li>
       <li><strong>Personal:</strong> lo liquidado cada mes según la planilla de personal (horas trabajadas y sueldo fijo de administración), sin cargas sociales ni aguinaldos.</li>
-      <li><strong>Alquiler:</strong> supuesto de $2.000.000 por mes hoy, ajustado cada tres meses por IPC (ver tabla).</li>
+      <li><strong>Alquiler:</strong> supuesto de $2.000.000 por mes hoy, ajustado cada tres meses por IPC.</li>
       <li><strong>Servicios:</strong> gas, Fudo, teléfono, ART y otros pagados por Mercado Pago, y la luz consumida según las facturas de Naturgy (la de octubre, estimada con el promedio).</li>
       <li><strong>Otros:</strong> gastos operativos varios y retenciones de Mercado Pago, más $450.000 por mes estimados de contador y seguro.</li>
       <li><strong>Fuera del EBIT:</strong> shows (se muestran aparte), capacitaciones, indumentaria, mejoras del local, gastos legales, cuotas de créditos, recargos por mora, retiros de los socios y ahorro.</li>
