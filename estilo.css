@@ -251,3 +251,5 @@
   tr.det td{padding-top:0;font-size:14px;color:var(--texto-suave)}
   .cards.nums .card h3{font-size:clamp(32px,3.4vw,42px);line-height:1;margin-bottom:12px}
   .btn.big{display:block;text-align:center;font-size:clamp(17px,2vw,22px);padding:26px 32px;border-radius:var(--r2)}
+  .btn.verde{background:var(--verde);border:1px solid #3f7a54}
+  .btn.verde:hover{background:#2d5a3c}
