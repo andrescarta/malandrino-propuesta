@@ -259,3 +259,7 @@
   .bateria.full i em{font-size:40px}
   .bateria.full em.libre{font-size:18px}
   @media (max-width:520px){ .bateria.full{height:64px} .bateria.full i em{font-size:28px} .bateria.full em.libre{font-size:12px} }
+
+  .facts .uso.fila{grid-column:1/-1}
+  .pills.col{flex-direction:column;align-items:flex-start}
+  h3.sub-pills{font:900 20px/1.1 var(--titulo);text-transform:uppercase;letter-spacing:.02em;margin:24px 0 12px}
