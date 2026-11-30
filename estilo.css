@@ -253,3 +253,9 @@
   .btn.big{display:block;text-align:center;font-size:clamp(17px,2vw,22px);padding:26px 32px;border-radius:var(--r2)}
   .btn.verde{background:var(--verde);border:1px solid #3f7a54}
   .btn.verde:hover{background:#2d5a3c}
+  .bat-link{display:block;text-decoration:none;color:inherit}
+  .facts .uso .vermas{display:inline;color:var(--crema);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .bateria.full{height:84px;margin:0}
+  .bateria.full i em{font-size:40px}
+  .bateria.full em.libre{font-size:18px}
+  @media (max-width:520px){ .bateria.full{height:64px} .bateria.full i em{font-size:28px} .bateria.full em.libre{font-size:12px} }
