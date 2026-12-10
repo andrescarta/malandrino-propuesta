@@ -286,3 +286,8 @@
   ul.clean.pilled{gap:28px}
   ul.clean.pilled li{padding-left:0}
   ul.clean.pilled li::before{display:none}
+
+  ul.clean.lead{gap:22px}
+  ul.clean.lead li{padding-left:28px}
+  ul.clean.lead li::before{top:.5em}
+  ul.clean.lead li strong{display:block;font-size:1.22em;line-height:1.2;color:var(--crema);margin-bottom:6px}
