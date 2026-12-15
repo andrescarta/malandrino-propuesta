@@ -303,5 +303,3 @@
   .contexto .ctx-cierre{margin:32px 0 0;font:900 22px/1.2 var(--titulo);text-transform:uppercase;letter-spacing:.01em}
   .contexto .ctx-fuente{margin:14px 0 0;font-size:12.5px;line-height:1.4;color:#6a746e}
   @media (max-width:720px){ section.contexto{padding:48px 0} .ctx-stats{grid-template-columns:1fr;gap:18px} .contexto .ctx-cierre{font-size:19px} }
-
-  @media (min-width:1000px){ .cards .card.ancho{grid-column:span 3} }
