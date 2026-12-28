@@ -1,6 +1,6 @@
 {
- "periodo": "Marzo a octubre 2026",
- "actualizado": "2026-11-22",
+ "periodo": "Marzo a diciembre 2026 (diciembre al 28/12)",
+ "actualizado": "2026-12-28",
  "supuestos": {
   "comisiones_iibb": 0.06,
   "contador_seguro_mensual": 450000,
@@ -15,7 +15,8 @@
    "Ago": 1.7,
    "Sep": 1.9,
    "Oct": 2.2
-  }
+  },
+  "servicios_otros_nov_dic": "estimado con el promedio de marzo a octubre"
  },
  "alquiler_tramos": [
   {
@@ -179,20 +180,57 @@
    "margen_ebit": 0.0656,
    "shows": 651888,
    "ebit_con_shows": 500904
+  },
+  {
+   "mes": "Nov",
+   "mes_largo": "Noviembre",
+   "ventas": 16722169,
+   "cuenta_corriente": 397100,
+   "mercaderia": 5815560,
+   "comisiones_iibb": 1003330,
+   "margen_bruto": 9903279,
+   "personal": 3771929,
+   "alquiler": 2000000,
+   "servicios": 1201458,
+   "otros": 676722,
+   "ebit": 2253170,
+   "margen_ebit": 0.1347,
+   "shows": 185000,
+   "ebit_con_shows": 2068170,
+   "estimado_costos": true
+  },
+  {
+   "mes": "Dic",
+   "mes_largo": "Diciembre",
+   "ventas": 24568669,
+   "cuenta_corriente": 704100,
+   "mercaderia": 8392657,
+   "comisiones_iibb": 1474120,
+   "margen_bruto": 14701892,
+   "personal": 4702452,
+   "alquiler": 2000000,
+   "servicios": 1201458,
+   "otros": 676722,
+   "ebit": 6121260,
+   "margen_ebit": 0.2491,
+   "shows": 891380,
+   "ebit_con_shows": 5229880,
+   "estimado_costos": true,
+   "parcial": true
   }
  ],
  "total": {
-  "ventas": 139117213,
-  "mercaderia": 37838509,
-  "comisiones_iibb": 8347034,
-  "margen_bruto": 92931671,
-  "personal": 35179374,
-  "alquiler": 14255069,
-  "servicios": 9611662,
-  "otros": 5413774,
-  "ebit": 28471792,
-  "shows": 3670068,
-  "ebit_con_shows": 24801723,
-  "margen_ebit": 0.2047
+  "ventas": 180408051,
+  "mercaderia": 52046726,
+  "comisiones_iibb": 10824484,
+  "margen_bruto": 117536842,
+  "personal": 43653755,
+  "alquiler": 18255069,
+  "servicios": 12014578,
+  "otros": 6767218,
+  "ebit": 36846222,
+  "shows": 4746448,
+  "ebit_con_shows": 32099773,
+  "margen_ebit": 0.2042
  }
 }
