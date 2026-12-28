@@ -16,7 +16,7 @@
    "Sep": 1.9,
    "Oct": 2.2
   },
-  "nov_dic": "servicios y otros de extractos MP; luz estimada (promedio devengado jun-sep $924.808); mercaderia de planilla PROVEEDORES"
+  "nov_dic": "servicios y otros de extractos MP; luz estimada (promedio devengado jun-sep $924.808); mercaderia = planilla PROVEEDORES + EGRESOS Mercaderia/insumos; personal nov incluye eventual Pereyra $80.480; gas dic: solo 1 pago (el otro es plan de pago)"
  },
  "alquiler_tramos": [
   {
@@ -186,17 +186,17 @@
    "mes_largo": "Noviembre",
    "ventas": 16722169,
    "cuenta_corriente": 397100,
-   "mercaderia": 5815560,
+   "mercaderia": 6519953,
    "comisiones_iibb": 1003330,
-   "margen_bruto": 9903279,
-   "personal": 3771929,
+   "margen_bruto": 9198886,
+   "personal": 3852409,
    "alquiler": 2000000,
    "servicios": 1358522,
    "otros": 669611,
-   "ebit": 2103217,
-   "margen_ebit": 0.1258,
+   "ebit": 1318344,
+   "margen_ebit": 0.0788,
    "shows": 185000,
-   "ebit_con_shows": 1918217,
+   "ebit_con_shows": 1133344,
    "luz_estimada": true
   },
   {
@@ -204,33 +204,33 @@
    "mes_largo": "Diciembre",
    "ventas": 24568669,
    "cuenta_corriente": 704100,
-   "mercaderia": 8392657,
+   "mercaderia": 8867829,
    "comisiones_iibb": 1474120,
-   "margen_bruto": 14701892,
+   "margen_bruto": 14226720,
    "personal": 4702452,
    "alquiler": 2000000,
-   "servicios": 1732555,
+   "servicios": 1391206,
    "otros": 775593,
-   "ebit": 5491292,
-   "margen_ebit": 0.2235,
+   "ebit": 5357469,
+   "margen_ebit": 0.2181,
    "shows": 891380,
-   "ebit_con_shows": 4599912,
+   "ebit_con_shows": 4466089,
    "parcial": true,
    "luz_estimada": true
   }
  ],
  "total": {
   "ventas": 180408051,
-  "mercaderia": 52046726,
+  "mercaderia": 53226291,
   "comisiones_iibb": 10824484,
-  "margen_bruto": 117536842,
-  "personal": 43653755,
+  "margen_bruto": 116357277,
+  "personal": 43734235,
   "alquiler": 18255069,
-  "servicios": 12702739,
+  "servicios": 12361390,
   "otros": 6858978,
-  "ebit": 36066301,
+  "ebit": 35147605,
   "shows": 4746448,
-  "ebit_con_shows": 31319852,
-  "margen_ebit": 0.1999
+  "ebit_con_shows": 30401156,
+  "margen_ebit": 0.1948
  }
 }
